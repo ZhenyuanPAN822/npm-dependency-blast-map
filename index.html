@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NPM Dependency Blast Map</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div>
+          <p class="eyebrow">Lockfile graph workbench</p>
+          <h1>NPM Dependency Blast Map</h1>
+          <p class="lede">Parse a real package-lock, trace transitive paths, and find which dependency nodes deserve attention first.</p>
+        </div>
+        <section class="target">
+          <label for="target">Project folder</label>
+          <div class="target-row">
+            <input id="target" />
+            <button id="analyze">Analyze</button>
+          </div>
+          <p>Use a folder with <code>package.json</code> and <code>package-lock.json</code>.</p>
+        </section>
+      </header>
+
+      <section id="summary" class="summary"></section>
+
+      <section class="workspace">
+        <section class="graph-pane">
+          <div class="pane-head">
+            <h2>Dependency blast graph</h2>
+            <a id="report" href="#" target="_blank">Markdown report</a>
+          </div>
+          <svg id="graph" viewBox="0 0 920 430" role="img" aria-label="dependency graph"></svg>
+        </section>
+        <aside class="inspector">
+          <h2>Hotspots</h2>
+          <div id="hotspots"></div>
+        </aside>
+      </section>
+
+      <section class="details">
+        <div>
+          <h2>Findings</h2>
+          <div id="findings"></div>
+        </div>
+        <div>
+          <h2>Duplicate versions</h2>
+          <div id="duplicates"></div>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

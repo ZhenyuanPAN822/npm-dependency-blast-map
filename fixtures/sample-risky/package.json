@@ -1,0 +1,12 @@
+{
+  "name": "sample-risky-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "web-framework": "^2.0.0",
+    "build-tool": "^5.0.0",
+    "legacy-widget": "^1.0.0"
+  },
+  "devDependencies": {
+    "test-runner": "^3.0.0"
+  }
+}

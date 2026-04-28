@@ -1,0 +1,11 @@
+{
+  "name": "sample-complex-workspace",
+  "version": "1.0.0",
+  "dependencies": {
+    "@scope/api-client": "^4.0.0",
+    "dashboard-kit": "^2.0.0"
+  },
+  "optionalDependencies": {
+    "native-compressor": "^1.0.0"
+  }
+}

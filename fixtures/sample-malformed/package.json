@@ -1,0 +1,7 @@
+{
+  "name": "sample-malformed",
+  "version": "1.0.0",
+  "dependencies": {
+    "broken": "1.0.0"
+  }
+}
